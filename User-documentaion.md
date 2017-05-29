@@ -1,11 +1,11 @@
 The heat machine simulation program is supposed to calculate the power a heat machine (only diesel 4-stroke for now) using discrete calculations on the PV diagram of the machine.
 
 # Dependecies
-JRE >= 1.8.0
-JavaFX >= 8.0 (Bundled with oracle JRE >= 1.8.0)
+* JRE >= 1.8.0
+* JavaFX >= 8.0 (Bundled with oracle JRE >= 1.8.0)
 
 # Support
-Cross-platform (it's Java, man)
+* Cross-platform (it's Java, man)
 
 # Usage
 ## As a program
